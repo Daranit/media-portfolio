@@ -1,0 +1,52 @@
+h1 {
+    text-align: center;
+    font-size: 6vw;
+    color: #FFBD59;
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    text-align: left;
+    font-size: 2vw;
+    color: #FFBD59;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}    
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.5vw;
+    line-height: 2.5vw;
+    text-align: left;
+}
+
+.bodyContainer {
+    width: 100%;
+    padding: 3.5vw;
+    display: flex;
+}
+
+.displayphoto {
+    display: block;
+    padding-left: 0;
+    padding-top: 3vw;
+    width: calc(40% - 20px);
+    align-items: flex-start;
+}
+
+.mainphoto {
+    width: 100%;
+}   
+
+.filmdescription {
+    display: block;
+    align-items: center;
+    padding-top: 2vw;
+    padding-left: 6vw;
+    padding-right: 5vw;
+    width: calc(60% - 20px);
+}

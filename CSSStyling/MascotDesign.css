@@ -1,0 +1,45 @@
+h1 {
+    text-align: center;
+    font-size: 6vw;
+    color: #FFBD59;
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2vw;
+    color: #FFBD59;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.MLCmascot, .Eventmascot {
+    display: block;
+    justify-content: center;
+    padding-top: 1vw;
+}
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.5vw;
+    line-height: 2.5vw;
+    text-align: center;
+}
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    padding-top: 1vw;
+}
+
+.dotted-line {
+    border: none;              
+    border-top: 0.5vw dotted #FFBD59;  
+    border-radius: 1vw;
+    width: 50%;   
+    margin: 5vw auto;         
+}

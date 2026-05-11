@@ -1,0 +1,80 @@
+.bodyContainer {
+    width: 100%;
+    padding: 0;
+    display: flex;
+}
+
+.displayPhoto {
+    display: block;
+    padding-left: 0;
+    padding-top: 3vw;
+    width: calc(50% - 20px);
+    align-items: flex-start;
+}
+
+.mainPhoto {
+    height: 45vw;
+}
+
+.subcontainer {
+    display: block;
+    padding-top: 0;
+    padding-left: 6vw;
+    padding-right: 5vw;
+    width: calc(100% - 20px);
+}
+
+.worklist {
+    width: 100%;
+    display: block;
+    justify-content: flex-end;
+}
+
+ul {
+    text-align: right;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5vw;
+    list-style: none;
+    padding-bottom: 1.5vw;
+    margin-left: auto;
+    line-height: 2.5vw;
+}
+
+ul a {
+    text-decoration: underline;
+    color: white;
+}
+
+ul a:hover {
+    color: #FFBD59;
+    font-size: 1.7vw;
+    text-decoration: underline;
+}
+
+ol {
+    text-align: right;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1vw;
+    list-style: none;
+    padding-bottom: 1.5vw;
+    margin-left: auto;
+    line-height: 2.5vw;
+}
+
+.creativePortfolio {
+    padding-top: 3vw;
+    padding-bottom: 2vw;
+    height: 8vw;
+    display: block;
+    margin-left: auto;
+}
+
+p{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.3vw;
+    line-height: 2.5vw;
+    text-align: left;
+}

@@ -1,0 +1,76 @@
+h1 {
+    text-align: center;
+    font-size: 6vw;
+    color: #FFBD59;
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.5vw;
+    line-height: 2.5vw;
+    text-align: left;
+}
+
+.bodyContainer {
+    width: 100%;
+    padding: 0;
+    display: flex;
+}
+
+.displayVideo {
+    display: block;
+    padding-left: 0;
+    padding-top: 3vw;
+    width: calc(40% - 20px);
+    align-items: flex-start;
+}
+
+.mainVideo {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+}
+
+.videodescription {
+    display: block;
+    align-items: center;
+    padding-top: 22vw;
+    padding-left: 6vw;
+    padding-right: 5vw;
+    width: calc(60% - 20px);
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.5vw;
+    line-height: 2.5vw;
+    text-align: left;
+}
+
+.dotted-line {
+    border: none;              
+    border-top: 0.5vw dotted #FFBD59;  
+    border-radius: 1vw;
+    width: 50%;   
+    margin: 5vw auto;         
+}
+
+.RecapVideo {
+    padding-top: 3vw;
+    display: block;
+    margin: 0 auto;
+    width: 80vw;
+    aspect-ratio: 16 / 9;
+}
+
+.Closure {
+    padding-top: 3vw;
+    display: block;
+    margin: 0 auto;
+    width: 80vw;
+    aspect-ratio: 16 / 9;
+}

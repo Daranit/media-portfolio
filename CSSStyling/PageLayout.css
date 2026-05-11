@@ -1,0 +1,42 @@
+body {
+    margin-top: 3vw;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    margin-bottom: 5vw;
+    background-image: url("../media/Portfolio/MainBackground.png");
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between; /* pushes logo left, nav right */
+    align-items: center; /* vertical alignment */
+    padding: none;
+}
+
+.logo img {
+    height: 4vw;
+}
+
+header nav a {
+    font-size: 1.3vw;
+    margin-left: 5vw;
+    text-decoration: none;
+    color: #FFBD59;
+    
+}
+
+nav a:hover {
+    color:goldenrod;
+    font-size: 2vw;
+    text-decoration: underline;
+}
+
+footer nav a {
+    font-size: 1.3vw;
+    margin-left: 8.3vw;
+    text-decoration: none;
+    color: #FFBD59;
+}
+
+

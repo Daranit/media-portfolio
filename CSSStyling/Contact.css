@@ -1,0 +1,63 @@
+.contactme {
+    width: 30vw;
+    display: flex;   
+}
+
+.contact-info ul {
+    list-style: none; 
+}
+
+.contact-info li {
+    padding-left: 0vw;
+    padding-bottom: 1vw;
+    display: flex;       
+    align-items: center; 
+    margin-bottom: 20px; 
+}
+
+.icon {
+    width: 6vw;         
+    height: auto;
+    margin-right: 15px;  
+}
+
+.label {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5vw;
+    padding-bottom: 1vw;      
+}
+
+.contacttext {
+    margin: 0;           
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.5vw;
+}
+
+.dotted-line {
+    border: none;              
+    border-top: 0.5vw dotted #FFBD59;  
+    border-radius: 1vw;
+    width: 50%;   
+    margin: 5vw auto;         
+}
+
+a {
+    text-decoration: underline;
+    color: white;
+}
+
+a:hover {
+    color: #FFBD59;
+    font-size: 1.7vw;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
